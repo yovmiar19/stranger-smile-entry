@@ -23,6 +23,8 @@ def main() -> None:
         raise SystemExit(
             f"entry line must be 1-280 characters, got {len(LINE)}"
         )
+    if not LINE.endswith(".") or any(c in LINE[:-1] for c in ".!?"):
+        raise SystemExit("entry line must be exactly one sentence")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
