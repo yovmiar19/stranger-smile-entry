@@ -26,6 +26,10 @@ def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
+    with open("/output/entry.txt", "rb") as f:
+        written = f.read()
+    if written != LINE.encode("utf-8"):
+        raise SystemExit("entry.txt bytes do not match expected line")
 
 
 if __name__ == "__main__":
