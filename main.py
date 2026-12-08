@@ -2,19 +2,19 @@
 """One sentence that makes a stranger smile.
 
 Writes exactly one sentence to /output/entry.txt:
-"Statistically, someone you've forgotten still tells a story about the
-time you were kind to them, and in that story you're always a little
-taller."
+"If you've ever apologized to a chair after bumping into it,
+congratulations: you're the kind of person the universe was hoping
+would show up."
 
-Deterministic: the same 146 bytes on every run, no trailing newline.
+Deterministic: the same 141 bytes on every run, no trailing newline.
 """
 
 import os
 
 LINE = (
-    "Statistically, someone you've forgotten still tells a story about "
-    "the time you were kind to them, and in that story you're always a "
-    "little taller."
+    "If you've ever apologized to a chair after bumping into it, "
+    "congratulations: you're the kind of person the universe was hoping "
+    "would show up."
 )
 
 
